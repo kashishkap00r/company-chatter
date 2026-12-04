@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-03T00:23:29+00:00",
+  "last_updated": "2026-12-04T03:12:15+00:00",
   "quarters": [
     {
       "name": "Q2 FY27",
@@ -12,8 +12,8 @@
       "is_primary": true,
       "summary": {
         "total_companies": 250,
-        "chatter_eligible": 168,
-        "chatter_covered": 44,
+        "chatter_eligible": 170,
+        "chatter_covered": 45,
         "pnf_eligible": 0,
         "pnf_covered": 0
       },
@@ -1984,11 +1984,11 @@
           "symbol": "IDEA",
           "name": "Vodafone Idea Limited",
           "chatter": {
-            "eligible": false,
-            "eligible_since": null,
-            "covered": false,
-            "covered_in_edition": null,
-            "covered_date": null
+            "eligible": true,
+            "eligible_since": "2026-11-01",
+            "covered": true,
+            "covered_in_edition": "The Chatter: SEBI, Eicher Motors, Ashok Leyland, Vodafone, Patanjali &amp; More",
+            "covered_date": "2026-11-18"
           },
           "pnf": {
             "eligible": false,
@@ -4018,8 +4018,8 @@
           "symbol": "TATAPOWER",
           "name": "Tata Power Company Limited",
           "chatter": {
-            "eligible": false,
-            "eligible_since": null,
+            "eligible": true,
+            "eligible_since": "2026-11-01",
             "covered": false,
             "covered_in_edition": null,
             "covered_date": null
