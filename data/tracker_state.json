@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-07T11:28:05+00:00",
+  "last_updated": "2026-12-08T13:11:31+00:00",
   "quarters": [
     {
       "name": "Q2 FY27",
@@ -1139,7 +1139,7 @@
           "name": "Deepak Nitrite Limited",
           "chatter": {
             "eligible": true,
-            "eligible_since": "2026-11-01",
+            "eligible_since": "2026-12-01",
             "covered": false,
             "covered_in_edition": null,
             "covered_date": null
