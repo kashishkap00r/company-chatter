@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-12T16:56:04+00:00",
+  "last_updated": "2026-12-13T15:59:55+00:00",
   "quarters": [
     {
       "name": "Q2 FY27",
@@ -12,8 +12,8 @@
       "is_primary": true,
       "summary": {
         "total_companies": 250,
-        "chatter_eligible": 181,
-        "chatter_covered": 47,
+        "chatter_eligible": 182,
+        "chatter_covered": 48,
         "pnf_eligible": 0,
         "pnf_covered": 0
       },
@@ -1084,11 +1084,11 @@
           "symbol": "CUMMINSIND",
           "name": "Cummins India Limited",
           "chatter": {
-            "eligible": false,
-            "eligible_since": null,
-            "covered": false,
-            "covered_in_edition": null,
-            "covered_date": null
+            "eligible": true,
+            "eligible_since": "2026-11-01",
+            "covered": true,
+            "covered_in_edition": "The Chatter: SEBI, Eicher Motors, Ashok Leyland, Vodafone, Patanjali &amp; More",
+            "covered_date": "2026-11-18"
           },
           "pnf": {
             "eligible": false,
