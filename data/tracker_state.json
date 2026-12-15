@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-14T17:20:40+00:00",
+  "last_updated": "2026-12-15T21:39:59+00:00",
   "quarters": [
     {
       "name": "Q2 FY27",
@@ -1589,7 +1589,7 @@
           "name": "Grasim Industries Limited",
           "chatter": {
             "eligible": true,
-            "eligible_since": "2026-11-01",
+            "eligible_since": "2026-12-01",
             "covered": false,
             "covered_in_edition": null,
             "covered_date": null
