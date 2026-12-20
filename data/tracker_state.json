@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-19T07:52:08+00:00",
+  "last_updated": "2026-12-20T08:02:07+00:00",
   "quarters": [
     {
       "name": "Q2 FY27",
@@ -1409,7 +1409,7 @@
           "name": "Fortis Healthcare Limited",
           "chatter": {
             "eligible": true,
-            "eligible_since": "2026-12-01",
+            "eligible_since": "2026-11-01",
             "covered": true,
             "covered_in_edition": "The Chatter: NSE, Canara Bank, Godrej &amp; More",
             "covered_date": "2026-12-09"
