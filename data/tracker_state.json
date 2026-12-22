@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-21T08:51:41+00:00",
+  "last_updated": "2026-12-22T08:52:06+00:00",
   "quarters": [
     {
       "name": "Q2 FY27",
@@ -12,7 +12,7 @@
       "is_primary": true,
       "summary": {
         "total_companies": 250,
-        "chatter_eligible": 184,
+        "chatter_eligible": 185,
         "chatter_covered": 49,
         "pnf_eligible": 0,
         "pnf_covered": 0
@@ -238,8 +238,8 @@
           "symbol": "AJANTPHARM",
           "name": "Ajanta Pharma Limited",
           "chatter": {
-            "eligible": false,
-            "eligible_since": null,
+            "eligible": true,
+            "eligible_since": "2026-10-01",
             "covered": false,
             "covered_in_edition": null,
             "covered_date": null
