@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-23T08:47:57+00:00",
+  "last_updated": "2026-12-24T08:49:00+00:00",
   "quarters": [
     {
       "name": "Q2 FY27",
@@ -12,8 +12,8 @@
       "is_primary": true,
       "summary": {
         "total_companies": 250,
-        "chatter_eligible": 185,
-        "chatter_covered": 49,
+        "chatter_eligible": 188,
+        "chatter_covered": 50,
         "pnf_eligible": 0,
         "pnf_covered": 0
       },
@@ -2092,8 +2092,8 @@
           "symbol": "INDUSINDBK",
           "name": "IndusInd Bank Limited",
           "chatter": {
-            "eligible": false,
-            "eligible_since": null,
+            "eligible": true,
+            "eligible_since": "2026-10-01",
             "covered": false,
             "covered_in_edition": null,
             "covered_date": null
@@ -2632,11 +2632,11 @@
           "symbol": "LT",
           "name": "Larsen & Toubro Limited",
           "chatter": {
-            "eligible": false,
-            "eligible_since": null,
-            "covered": false,
-            "covered_in_edition": null,
-            "covered_date": null
+            "eligible": true,
+            "eligible_since": "2026-10-01",
+            "covered": true,
+            "covered_in_edition": "The Chatter: SEBI, L&amp;T, Cipla, SBI Life Insurance &amp; More",
+            "covered_date": "2026-10-28"
           },
           "pnf": {
             "eligible": false,
@@ -2830,8 +2830,8 @@
           "symbol": "MAXHEALTH",
           "name": "Max Healthcare Institute Limited",
           "chatter": {
-            "eligible": false,
-            "eligible_since": null,
+            "eligible": true,
+            "eligible_since": "2026-11-01",
             "covered": false,
             "covered_in_edition": null,
             "covered_date": null
